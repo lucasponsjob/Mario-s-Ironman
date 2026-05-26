@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mario Riera — Half Ironman 70.3 Agadir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Barlow:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-logo">MR</div>
+    <div class="nav-event">HALF IRONMAN 70.3 · AGADIR 2026</div>
+    <div class="nav-phase" id="nav-phase">SEMANA 3 · BASE</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-label">BARCELONA · 2003 · TRIATLETA</div>
+      <h1 class="hero-name">
+        <span class="hero-name-first">MARIO</span>
+        <span class="hero-name-last">RIERA</span>
+      </h1>
+      <div class="hero-subtitle">HALF IRONMAN <span class="accent">70.3</span> · AGADIR</div>
+      <div class="countdown" id="countdown">
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-days">153</span>
+          <span class="countdown-label">DÍAS</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-hours">00</span>
+          <span class="countdown-label">HORAS</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-mins">00</span>
+          <span class="countdown-label">MIN</span>
+        </div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cd-secs">00</span>
+          <span class="countdown-label">SEG</span>
+        </div>
+      </div>
+      <div class="hero-tagline">Del entrenamiento a la meta. Cada kilómetro cuenta.</div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- PROGRESS TIMELINE -->
+  <section class="section-light timeline-section">
+    <div class="container">
+      <div class="section-label">01 / PROGRESO</div>
+      <h2 class="section-heading">25 <span class="accent">semanas.</span><br>Un objetivo.</h2>
+      <div class="timeline-track" id="timeline-track"></div>
+      <div class="timeline-legend">
+        <div class="legend-item"><span class="legend-dot base"></span> BASE</div>
+        <div class="legend-item"><span class="legend-dot build"></span> BUILD</div>
+        <div class="legend-item"><span class="legend-dot race-spec"></span> RACE-SPEC</div>
+        <div class="legend-item"><span class="legend-dot taper"></span> TAPER</div>
+        <div class="legend-item"><span class="legend-dot recovery"></span> RECOVERY</div>
+      </div>
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-num" data-target="3">0</div>
+          <div class="stat-label">Semana actual</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" data-target="22">0</div>
+          <div class="stat-label">Semanas restantes</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" data-target="12">0</div>
+          <div class="stat-label">% completado</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="days-stat" data-target="153">0</div>
+          <div class="stat-label">Días para la carrera</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRENT WEEK -->
+  <section class="section-dark week-section">
+    <div class="container">
+      <div class="section-label">02 / ESTA SEMANA</div>
+      <div class="week-header">
+        <div>
+          <h2 class="section-heading">Semana <span class="accent" id="current-week-num">3</span></h2>
+          <div class="week-phase-badge" id="week-phase-badge">FASE BASE · PRIMERA PROGRESIÓN</div>
+        </div>
+        <div class="week-kcal">
+          <div class="kcal-label">OBJETIVO CALÓRICO HOY</div>
+          <div class="kcal-value" id="kcal-value">3,900 – 4,200 <span>kcal</span></div>
+          <div class="kcal-sub" id="kcal-sub">Martes · DÍA PESADO</div>
+        </div>
+      </div>
+      <div class="workouts-grid">
+        <div class="workout-card swim">
+          <div class="workout-icon">🏊</div>
+          <div class="workout-discipline">NATACIÓN</div>
+          <div class="workout-volume" id="wk-swim">10 km</div>
+          <div class="workout-detail">Series velocidad + larga raza simulada</div>
+          <div class="workout-sessions">4 sesiones</div>
+        </div>
+        <div class="workout-card bike">
+          <div class="workout-icon">🚴</div>
+          <div class="workout-discipline">CICLISMO</div>
+          <div class="workout-volume" id="wk-bike">190 km</div>
+          <div class="workout-detail">Z2 largo + FTP + Long Ride 130km sábado</div>
+          <div class="workout-sessions">3 sesiones</div>
+        </div>
+        <div class="workout-card run">
+          <div class="workout-icon">🏃</div>
+          <div class="workout-discipline">CARRERA</div>
+          <div class="workout-volume" id="wk-run">36 km</div>
+          <div class="workout-detail">Tempo Z3-Z4 + recovery + long run 20km</div>
+          <div class="workout-sessions">4 sesiones</div>
+        </div>
+        <div class="workout-card strength">
+          <div class="workout-icon">💪</div>
+          <div class="workout-discipline">FUERZA</div>
+          <div class="workout-volume">2×</div>
+          <div class="workout-detail">Upper/core · Lower/core</div>
+          <div class="workout-sessions">~17h total semana</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRAVA STATS -->
+  <section class="section-light strava-section">
+    <div class="container">
+      <div class="section-label">03 / ESTADÍSTICAS</div>
+      <h2 class="section-heading">En números.</h2>
+      <div class="strava-disclaimer">Datos de entrenamiento · Strava · Semanas 1–3 (7 May – 26 May 2026)</div>
+      <div class="strava-grid">
+        <div class="strava-big-card swim-stat">
+          <div class="strava-sport-label">🏊 NATACIÓN</div>
+          <div class="strava-main-num" data-target="27">0</div>
+          <div class="strava-main-unit">km</div>
+          <div class="strava-sub-stats">
+            <div><span>Sesiones</span><strong>12</strong></div>
+            <div><span>Tiempo</span><strong>10h 45m</strong></div>
+            <div><span>Ritmo avg</span><strong>2:22/100m</strong></div>
+          </div>
+        </div>
+        <div class="strava-big-card bike-stat">
+          <div class="strava-sport-label">🚴 CICLISMO</div>
+          <div class="strava-main-num" data-target="510">0</div>
+          <div class="strava-main-unit">km</div>
+          <div class="strava-sub-stats">
+            <div><span>Sesiones</span><strong>9</strong></div>
+            <div><span>Tiempo</span><strong>18h 20m</strong></div>
+            <div><span>Desnivel</span><strong>4.200m</strong></div>
+          </div>
+        </div>
+        <div class="strava-big-card run-stat">
+          <div class="strava-sport-label">🏃 CARRERA</div>
+          <div class="strava-main-num" data-target="99">0</div>
+          <div class="strava-main-unit">km</div>
+          <div class="strava-sub-stats">
+            <div><span>Sesiones</span><strong>11</strong></div>
+            <div><span>Tiempo</span><strong>8h 55m</strong></div>
+            <div><span>Ritmo avg</span><strong>5:24/km</strong></div>
+          </div>
+        </div>
+      </div>
+      <div class="total-hours">
+        <div class="total-hours-label">HORAS TOTALES DE ENTRENAMIENTO</div>
+        <div class="total-hours-num"><span data-target="42">0</span>h</div>
+        <div class="total-hours-sub">desde el 7 de mayo · semanas 1–3</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUTRITION -->
+  <section class="section-dark nutrition-section">
+    <div class="container">
+      <div class="section-label">04 / NUTRICIÓN</div>
+      <div class="nutrition-layout">
+        <div class="nutrition-text">
+          <h2 class="section-heading">Combustible<br>para <span class="accent">ganar.</span></h2>
+          <p class="nutrition-desc">Un plan nutricional periodizado de 6 comidas al día, ajustado a la intensidad de cada sesión. Desde los 2.900 kcal de los días de recuperación hasta los 4.500 kcal del Long Ride del sábado.</p>
+          <div class="nutrition-principles">
+            <div class="principle">
+              <div class="principle-icon">⚡</div>
+              <div>
+                <div class="principle-title">ENERGÍA</div>
+                <div class="principle-desc">Carbohidratos de calidad pre y post entreno — avena, arroz, banana</div>
+              </div>
+            </div>
+            <div class="principle">
+              <div class="principle-icon">💧</div>
+              <div>
+                <div class="principle-title">HIDRATACIÓN</div>
+                <div class="principle-desc">Electrolitos y agua ajustados a intensidad y duración de sesión</div>
+              </div>
+            </div>
+            <div class="principle">
+              <div class="principle-icon">🔄</div>
+              <div>
+                <div class="principle-title">RECUPERACIÓN</div>
+                <div class="principle-desc">Proteína + carbohidratos en ventana post-entreno — whey, yogur, salmón</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="nutrition-cards">
+          <div class="kcal-card normal">
+            <div class="kcal-card-type">NORMAL</div>
+            <div class="kcal-card-days">Lun · Mié · Jue · Vie · Dom</div>
+            <div class="kcal-card-range">3.500 – 3.700</div>
+            <div class="kcal-card-unit">kcal / día</div>
+          </div>
+          <div class="kcal-card pesado">
+            <div class="kcal-card-type">PESADO</div>
+            <div class="kcal-card-days">Martes · Ciclismo largo</div>
+            <div class="kcal-card-range">3.900 – 4.200</div>
+            <div class="kcal-card-unit">kcal / día</div>
+          </div>
+          <div class="kcal-card pico">
+            <div class="kcal-card-type">PICO</div>
+            <div class="kcal-card-days">Sábado · Long Ride + Brick</div>
+            <div class="kcal-card-range">4.200 – 4.500</div>
+            <div class="kcal-card-unit">kcal / día</div>
+          </div>
+          <div class="kcal-card recovery-card">
+            <div class="kcal-card-type">RECOVERY</div>
+            <div class="kcal-card-days">Semana de descarga</div>
+            <div class="kcal-card-range">2.900 – 3.100</div>
+            <div class="kcal-card-unit">kcal / día</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPPORT -->
+  <section class="support-section">
+    <div class="support-orb"></div>
+    <div class="container support-content">
+      <div class="section-label">05 / APOYA A MARIO</div>
+      <h2 class="support-heading">Sé parte<br>de su <span class="accent">historia.</span></h2>
+      <p class="support-desc">Mario entrena más de 20 horas a la semana para llegar a la línea de salida del Half Ironman 70.3 de Agadir. Cada apoyo cuenta para cubrir los costes de preparación, equipamiento y viaje.</p>
+      <div class="support-actions">
+        <button class="btn-primary" disabled>PRÓXIMAMENTE — APOYO DIRECTO</button>
+        <div class="support-social">Síguele en <strong>@bymarioriera</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-name">MARIO RIERA</div>
+    <div class="footer-event">HALF IRONMAN 70.3 · AGADIR · OCTUBRE 2026</div>
+    <div class="footer-credit">Plan por @bymarioriera</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
